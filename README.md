@@ -1,2 +1,2 @@
-# jhughes.github.io
+# jhughes
 Jared's testing ground
